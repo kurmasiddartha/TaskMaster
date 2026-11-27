@@ -1,0 +1,19 @@
+{
+  "name": "taskmaster",
+  "version": "1.0.0",
+  "description": "TaskMaster — Minimal & Lightweight Task Management Platform with localStorage",
+  "scripts": {
+    "dev": "npm --prefix client dev",
+    "start": "npm --prefix client dev",
+    "build": "npm --prefix client build",
+    "preview": "npm --prefix client preview"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "task-manager",
+    "localstorage"
+  ],
+  "author": "",
+  "license": "MIT"
+}
